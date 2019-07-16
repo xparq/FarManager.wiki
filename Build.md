@@ -1,4 +1,4 @@
-Build modes, via args to `build.bat` (I've only played with MSVC yet, not GCC):
+Build modes, via args to `build.bat` (I've only played with MSVC yet, not GCC), for example:
 
 - release build for 64-bit:
 
@@ -6,14 +6,13 @@ Build modes, via args to `build.bat` (I've only played with MSVC yet, not GCC):
     build vc 64
     ~~~~
 
-- debug 32-bit -- _but I'm no longer sure if setting DEBUG is really needed or not!_:
+- debug 32-bit
 
     ~~~~
-    set DEBUG=1
     build vc 32 debug
     ~~~~
 
-I've only built FAR itself, not the plugins, `cd`-ing into the `far` dir. But be prepared, even that alone **consumes a stunning 1GB**, with the work files of both a debug and release build!
+I've only built FAR itself, not the plugins, running `build` from the `far` dir. Be prepared, even that alone **consumes a stunning 1GB** with all the work files of both a debug and release build! A full debug build takes ~5 minutes on my old Lenovo T400 laptop, after a fresh git pull, totally acceptable. Note, though, that in the release build, the linker appears to be stuck "Generating code" -- but eventually finishes, it just takes another 2 minutes...
 
 ---------------
 Tweaking `build.bat` to work in my "VS2019 shell":
