@@ -24,3 +24,16 @@ On my local setup, the original build script failed, and I couldn't find docs ab
     :set_vcvars
     set CL=
     goto :EOF
+
+-------------------------------------------------------------------------------
+OBSOLETE:
+
+Initially I had two worktrees locally, one for "latching" the "pristine" GitHub state of my local fork (both pull and push), and another one for the potentially messy local build, mostly because:
+
+1. The original build script crashed on my setup, so  I had to change it.
+
+2. Also added some convenience build scripts, too. It would have been embarrassing to accidentally check any of these in. ;)
+
+3. Also, I was not 1001% sure about the cleanliness of the original repo, so if I'd build directly in there, how much garbage would Git accidentally pick up. I just didn't want to risk any pollution at the very first PR of my life. ;)
+
+But now, with a bit more confidence with the project and Git (`git status` remains clean after a full dual debug+release build!), I'm back to normal business with just one.
