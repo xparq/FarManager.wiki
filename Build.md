@@ -28,7 +28,7 @@ On my local setup, the original build script failed, and I couldn't find docs ab
 -------------------------------------------------------------------------------
 OBSOLETE:
 
-Initially I had two worktrees locally, one for "latching" the "pristine" GitHub state of my local fork (both pull and push), and another one for the potentially messy local build, mostly because:
+Initially, I had two work trees locally, one for "latching" the "pristine" GitHub state of my local fork (both pull and push), and another one for the potentially messy local build, mostly because:
 
 1. The original build script crashed on my setup, so  I had to change it.
 
