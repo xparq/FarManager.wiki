@@ -30,10 +30,10 @@ OBSOLETE:
 
 Initially, I had two work trees locally, one for "latching" the "pristine" GitHub state of my local fork (both pull and push), and another one for the potentially messy local build, mostly because:
 
-1. The original build script crashed on my setup, so  I had to change it.
+1. The original build script failed on my setup, so  I had to change it.
 
-2. Also added some convenience build scripts, too. It would have been embarrassing to accidentally check any of these in. ;)
+2. I added some convenience build scripts, too. It would have been embarrassing to accidentally check any of these in. ;)
 
-3. Also, I was not 1001% sure about the cleanliness of the original repo, i.e. had I built directly in there, how much garbage would Git accidentally pick up. I just didn't want to risk any pollution at the very first PR of my life. ;)
+3. Also, I was not 100% sure about the cleanliness of the original repo, i.e. had I built directly in there, how much garbage would Git accidentally pick up. I just didn't want to risk any pollution at the very first PR of my life. ;)
 
 But now, with a bit more confidence with the project and Git (`git status` remains clean after a full dual debug+release build!), I'm back to normal business with just one.
