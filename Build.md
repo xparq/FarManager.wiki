@@ -34,6 +34,6 @@ Initially I had two worktrees locally, one for "latching" the "pristine" GitHub 
 
 2. Also added some convenience build scripts, too. It would have been embarrassing to accidentally check any of these in. ;)
 
-3. Also, I was not 1001% sure about the cleanliness of the original repo, so if I'd build directly in there, how much garbage would Git accidentally pick up. I just didn't want to risk any pollution at the very first PR of my life. ;)
+3. Also, I was not 1001% sure about the cleanliness of the original repo, i.e. had I built directly in there, how much garbage would Git accidentally pick up. I just didn't want to risk any pollution at the very first PR of my life. ;)
 
 But now, with a bit more confidence with the project and Git (`git status` remains clean after a full dual debug+release build!), I'm back to normal business with just one.
